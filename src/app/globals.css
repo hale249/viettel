@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  
+  /* Màu chủ đạo - Primary Blue */
+  --color-primary: #0A65B7;
+  --color-primary-hover: #084B87;
+  --color-primary-light: #E8F4FD;
+  --color-primary-50: #F0F8FF;
+  --color-primary-100: #E8F4FD;
+  --color-primary-200: #D1E9FB;
+  --color-primary-300: #A3D3F7;
+  --color-primary-400: #47A7EF;
+  --color-primary-500: #0A65B7;
+  --color-primary-600: #084B87;
+  --color-primary-700: #073A6B;
+  --color-primary-800: #05284F;
+  --color-primary-900: #031633;
+  
+  /* Secondary colors */
+  --color-secondary: #6B7280;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  
+  /* Primary color theme */
+  --color-primary: #0A65B7;
+  --color-primary-50: #F0F8FF;
+  --color-primary-100: #E8F4FD;
+  --color-primary-200: #D1E9FB;
+  --color-primary-300: #A3D3F7;
+  --color-primary-400: #47A7EF;
+  --color-primary-500: #0A65B7;
+  --color-primary-600: #084B87;
+  --color-primary-700: #073A6B;
+  --color-primary-800: #05284F;
+  --color-primary-900: #031633;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    
+    /* Dark mode primary colors */
+    --color-primary: #47A7EF;
+    --color-primary-hover: #A3D3F7;
+    --color-primary-light: #073A6B;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "FS PFBeauSansPro";
+}
+
+@font-face {
+  font-family: 'FS PFBeauSansPro';
+  src: url('/fonts/FS-PFBeauSansPro.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Utility classes for primary colors */
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-primary-hover:hover {
+  color: var(--color-primary-hover);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-primary-hover:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.border-primary {
+  border-color: var(--color-primary);
+}

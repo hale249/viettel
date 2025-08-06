@@ -1,0 +1,1118 @@
+{
+  "status": 1,
+  "message": "success",
+  "router": "menu",
+  "data": {
+    "tree": [
+      {
+        "cat_id": 1,
+        "cat_parent": 0,
+        "cat_name": "Menu Khuyến Mãi",
+        "cat_status": "true",
+        "cat_desc": null,
+        "cat_icon": "",
+        "cat_source": null,
+        "cat_iframe": null,
+        "child": [
+          {
+            "cat_id": 10,
+            "cat_parent": 1,
+            "cat_name": "Khuyễn Mãi",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": null,
+            "cat_iframe": null,
+            "child": []
+          },
+          {
+            "cat_id": 16,
+            "cat_parent": 1,
+            "cat_name": "Tin công nghệ",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "uploads/202409/6ouoferf-Screenshot_5.png",
+            "cat_source": null,
+            "cat_iframe": null,
+            "child": []
+          }
+        ]
+      },
+      {
+        "cat_id": 4,
+        "cat_parent": 0,
+        "cat_name": "Menu TOP",
+        "cat_status": "true",
+        "cat_desc": null,
+        "cat_icon": "",
+        "cat_source": null,
+        "cat_iframe": null,
+        "child": [
+          {
+            "cat_id": 15,
+            "cat_parent": 4,
+            "cat_name": "Tin tức",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": "4",
+            "cat_iframe": "NewsCat",
+            "child": []
+          },
+          {
+            "cat_id": 22,
+            "cat_parent": 4,
+            "cat_name": "Chính sách",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": null,
+            "cat_iframe": null,
+            "child": [
+              {
+                "cat_id": 23,
+                "cat_parent": 22,
+                "cat_name": "Chính sách bảo mật",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 24,
+                "cat_parent": 22,
+                "cat_name": "Chính sách kiểm hàng",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 25,
+                "cat_parent": 22,
+                "cat_name": "Chính sách giao hàng",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 26,
+                "cat_parent": 22,
+                "cat_name": "Quy trình tiếp nhận và giải quyết khiếu nại",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 27,
+                "cat_parent": 22,
+                "cat_name": "Chính sách bảo hành",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 28,
+                "cat_parent": 22,
+                "cat_name": "Chính sách trả hàng - hoàn tiền",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cat_id": 8,
+        "cat_parent": 0,
+        "cat_name": "Menu Trang Chủ",
+        "cat_status": "true",
+        "cat_desc": null,
+        "cat_icon": "",
+        "cat_source": null,
+        "cat_iframe": null,
+        "child": [
+          {
+            "cat_id": 11,
+            "cat_parent": 8,
+            "cat_name": "Tin tức",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": null,
+            "cat_iframe": null,
+            "child": []
+          }
+        ]
+      },
+      {
+        "cat_id": 9,
+        "cat_parent": 0,
+        "cat_name": "Menu Chân Trang",
+        "cat_status": "true",
+        "cat_desc": null,
+        "cat_icon": "",
+        "cat_source": null,
+        "cat_iframe": null,
+        "child": [
+          {
+            "cat_id": 31,
+            "cat_parent": 9,
+            "cat_name": "Esim quốc tế",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": null,
+            "cat_iframe": null,
+            "child": [
+              {
+                "cat_id": 36,
+                "cat_parent": 31,
+                "cat_name": "Esim châu Á",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 38,
+                "cat_parent": 31,
+                "cat_name": "Esim Châu Mỹ",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 37,
+                "cat_parent": 31,
+                "cat_name": "Esim Châu Âu",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 39,
+                "cat_parent": 31,
+                "cat_name": "Esim Châu Úc",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 40,
+                "cat_parent": 31,
+                "cat_name": "Esim Châu Phi",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 41,
+                "cat_parent": 31,
+                "cat_name": "Esim đa quốc gia",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              }
+            ]
+          },
+          {
+            "cat_id": 42,
+            "cat_parent": 9,
+            "cat_name": "Sim quốc tế",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": null,
+            "cat_iframe": null,
+            "child": [
+              {
+                "cat_id": 43,
+                "cat_parent": 42,
+                "cat_name": "Sim Châu Á",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 44,
+                "cat_parent": 42,
+                "cat_name": "Sim Châu Âu",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 47,
+                "cat_parent": 42,
+                "cat_name": "Sim Châu Úc",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 46,
+                "cat_parent": 42,
+                "cat_name": "Sim Châu Mỹ",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 48,
+                "cat_parent": 42,
+                "cat_name": "Sim Châu Phi",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 49,
+                "cat_parent": 42,
+                "cat_name": "Sim đa quốc gia",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              }
+            ]
+          },
+          {
+            "cat_id": 29,
+            "cat_parent": 9,
+            "cat_name": "Chính sách",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": null,
+            "cat_iframe": null,
+            "child": [
+              {
+                "cat_id": 21,
+                "cat_parent": 29,
+                "cat_name": "Chính sách bảo mật",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 18,
+                "cat_parent": 29,
+                "cat_name": "Chính sách kiểm hàng",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 13,
+                "cat_parent": 29,
+                "cat_name": "Chính sách giao hàng",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 19,
+                "cat_parent": 29,
+                "cat_name": "Chính sách bảo hành",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 12,
+                "cat_parent": 29,
+                "cat_name": "Chính sách trả hàng - hoàn tiền",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              }
+            ]
+          },
+          {
+            "cat_id": 30,
+            "cat_parent": 9,
+            "cat_name": "Hướng dẫn",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": null,
+            "cat_iframe": null,
+            "child": [
+              {
+                "cat_id": 17,
+                "cat_parent": 30,
+                "cat_name": "Hướng dẫn mua hàng",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              },
+              {
+                "cat_id": 20,
+                "cat_parent": 30,
+                "cat_name": "Quy trình tiếp nhận và giải quyết khiếu nại",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": null,
+                "cat_iframe": null,
+                "child": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "map": {
+      "1": {
+        "cat_id": 1,
+        "cat_name": "Menu Khuyến Mãi",
+        "cat_parent": 0,
+        "child": [
+          10,
+          16
+        ]
+      },
+      "4": {
+        "cat_id": 4,
+        "cat_name": "Menu TOP",
+        "cat_parent": 0,
+        "child": [
+          15,
+          22
+        ]
+      },
+      "8": {
+        "cat_id": 8,
+        "cat_name": "Menu Trang Chủ",
+        "cat_parent": 0,
+        "child": [
+          11
+        ]
+      },
+      "9": {
+        "cat_id": 9,
+        "cat_name": "Menu Chân Trang",
+        "cat_parent": 0,
+        "child": [
+          31,
+          42,
+          29,
+          30
+        ]
+      },
+      "10": {
+        "cat_id": 10,
+        "cat_name": "Khuyễn Mãi",
+        "cat_parent": 1,
+        "child": []
+      },
+      "11": {
+        "cat_id": 11,
+        "cat_name": "Tin tức",
+        "cat_parent": 8,
+        "child": []
+      },
+      "12": {
+        "cat_id": 12,
+        "cat_name": "Chính sách trả hàng - hoàn tiền",
+        "cat_parent": 29,
+        "child": []
+      },
+      "13": {
+        "cat_id": 13,
+        "cat_name": "Chính sách giao hàng",
+        "cat_parent": 29,
+        "child": []
+      },
+      "15": {
+        "cat_id": 15,
+        "cat_name": "Tin tức",
+        "cat_parent": 4,
+        "child": []
+      },
+      "16": {
+        "cat_id": 16,
+        "cat_name": "Tin công nghệ",
+        "cat_parent": 1,
+        "child": []
+      },
+      "17": {
+        "cat_id": 17,
+        "cat_name": "Hướng dẫn mua hàng",
+        "cat_parent": 30,
+        "child": []
+      },
+      "18": {
+        "cat_id": 18,
+        "cat_name": "Chính sách kiểm hàng",
+        "cat_parent": 29,
+        "child": []
+      },
+      "19": {
+        "cat_id": 19,
+        "cat_name": "Chính sách bảo hành",
+        "cat_parent": 29,
+        "child": []
+      },
+      "20": {
+        "cat_id": 20,
+        "cat_name": "Quy trình tiếp nhận và giải quyết khiếu nại",
+        "cat_parent": 30,
+        "child": []
+      },
+      "21": {
+        "cat_id": 21,
+        "cat_name": "Chính sách bảo mật",
+        "cat_parent": 29,
+        "child": []
+      },
+      "22": {
+        "cat_id": 22,
+        "cat_name": "Chính sách",
+        "cat_parent": 4,
+        "child": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      "23": {
+        "cat_id": 23,
+        "cat_name": "Chính sách bảo mật",
+        "cat_parent": 22,
+        "child": []
+      },
+      "24": {
+        "cat_id": 24,
+        "cat_name": "Chính sách kiểm hàng",
+        "cat_parent": 22,
+        "child": []
+      },
+      "25": {
+        "cat_id": 25,
+        "cat_name": "Chính sách giao hàng",
+        "cat_parent": 22,
+        "child": []
+      },
+      "26": {
+        "cat_id": 26,
+        "cat_name": "Quy trình tiếp nhận và giải quyết khiếu nại",
+        "cat_parent": 22,
+        "child": []
+      },
+      "27": {
+        "cat_id": 27,
+        "cat_name": "Chính sách bảo hành",
+        "cat_parent": 22,
+        "child": []
+      },
+      "28": {
+        "cat_id": 28,
+        "cat_name": "Chính sách trả hàng - hoàn tiền",
+        "cat_parent": 22,
+        "child": []
+      },
+      "29": {
+        "cat_id": 29,
+        "cat_name": "Chính sách",
+        "cat_parent": 9,
+        "child": [
+          21,
+          18,
+          13,
+          19,
+          12
+        ]
+      },
+      "30": {
+        "cat_id": 30,
+        "cat_name": "Hướng dẫn",
+        "cat_parent": 9,
+        "child": [
+          17,
+          20
+        ]
+      },
+      "31": {
+        "cat_id": 31,
+        "cat_name": "Esim quốc tế",
+        "cat_parent": 9,
+        "child": [
+          36,
+          38,
+          37,
+          39,
+          40,
+          41
+        ]
+      },
+      "36": {
+        "cat_id": 36,
+        "cat_name": "Esim châu Á",
+        "cat_parent": 31,
+        "child": []
+      },
+      "37": {
+        "cat_id": 37,
+        "cat_name": "Esim Châu Âu",
+        "cat_parent": 31,
+        "child": []
+      },
+      "38": {
+        "cat_id": 38,
+        "cat_name": "Esim Châu Mỹ",
+        "cat_parent": 31,
+        "child": []
+      },
+      "39": {
+        "cat_id": 39,
+        "cat_name": "Esim Châu Úc",
+        "cat_parent": 31,
+        "child": []
+      },
+      "40": {
+        "cat_id": 40,
+        "cat_name": "Esim Châu Phi",
+        "cat_parent": 31,
+        "child": []
+      },
+      "41": {
+        "cat_id": 41,
+        "cat_name": "Esim đa quốc gia",
+        "cat_parent": 31,
+        "child": []
+      },
+      "42": {
+        "cat_id": 42,
+        "cat_name": "Sim quốc tế",
+        "cat_parent": 9,
+        "child": [
+          43,
+          44,
+          47,
+          46,
+          48,
+          49
+        ]
+      },
+      "43": {
+        "cat_id": 43,
+        "cat_name": "Sim Châu Á",
+        "cat_parent": 42,
+        "child": []
+      },
+      "44": {
+        "cat_id": 44,
+        "cat_name": "Sim Châu Âu",
+        "cat_parent": 42,
+        "child": []
+      },
+      "46": {
+        "cat_id": 46,
+        "cat_name": "Sim Châu Mỹ",
+        "cat_parent": 42,
+        "child": []
+      },
+      "47": {
+        "cat_id": 47,
+        "cat_name": "Sim Châu Úc",
+        "cat_parent": 42,
+        "child": []
+      },
+      "48": {
+        "cat_id": 48,
+        "cat_name": "Sim Châu Phi",
+        "cat_parent": 42,
+        "child": []
+      },
+      "49": {
+        "cat_id": 49,
+        "cat_name": "Sim đa quốc gia",
+        "cat_parent": 42,
+        "child": []
+      }
+    },
+    "allcatnew": [
+      {
+        "key": "tin-tuc",
+        "id": "4",
+        "label": "Tin tức"
+      },
+      {
+        "key": "tin-cong-nghe",
+        "id": "5",
+        "label": "Tin công nghệ"
+      },
+      {
+        "key": "danh-gia-san-pham",
+        "id": "6",
+        "label": "Đánh giá sản phẩm"
+      },
+      {
+        "key": "huong-dan-su-dung",
+        "id": "7",
+        "label": "Hướng dẫn sử dụng"
+      },
+      {
+        "key": "hoi-dap",
+        "id": "8",
+        "label": "Hỏi đáp"
+      },
+      {
+        "key": "khuyen-mai",
+        "id": "9",
+        "label": "Khuyễn Mãi"
+      },
+      {
+        "key": "chinh-sach",
+        "id": "11",
+        "label": "Chính sách"
+      }
+    ],
+    "allcatpro": [
+      {
+        "key": "camera",
+        "id": "1",
+        "label": "Camera"
+      },
+      {
+        "key": "thiet-bi-mang",
+        "id": "2",
+        "label": "Thiết bị mạng"
+      }
+    ],
+    "allcatpages": [
+      {
+        "key": "internal-news",
+        "id": "7",
+        "label": "Internal news"
+      }
+    ],
+    "allcatpackage": [
+      {
+        "cat_id": 1,
+        "cat_parent": 0,
+        "cat_name": "Gói cước di động (home)",
+        "cat_status": "true",
+        "cat_desc": null,
+        "cat_icon": "",
+        "cat_source": 1,
+        "cat_iframe": "PackageCat",
+        "child": [
+          {
+            "cat_id": 3,
+            "cat_parent": 1,
+            "cat_name": "HOT",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 3,
+            "cat_iframe": "PackageCat",
+            "child": []
+          },
+          {
+            "cat_id": 4,
+            "cat_parent": 1,
+            "cat_name": "GTGT",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 4,
+            "cat_iframe": "PackageCat",
+            "child": []
+          },
+          {
+            "cat_id": 5,
+            "cat_parent": 1,
+            "cat_name": "Quốc Tế",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 5,
+            "cat_iframe": "PackageCat",
+            "child": []
+          }
+        ]
+      },
+      {
+        "cat_id": 2,
+        "cat_parent": 0,
+        "cat_name": "Internet-Truyền hình-Camera (home)",
+        "cat_status": "true",
+        "cat_desc": null,
+        "cat_icon": "",
+        "cat_source": 2,
+        "cat_iframe": "PackageCat",
+        "child": [
+          {
+            "cat_id": 9,
+            "cat_parent": 2,
+            "cat_name": "Combo Internet",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 9,
+            "cat_iframe": "PackageCat",
+            "child": []
+          },
+          {
+            "cat_id": 7,
+            "cat_parent": 2,
+            "cat_name": "Truyền hình",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 7,
+            "cat_iframe": "PackageCat",
+            "child": []
+          },
+          {
+            "cat_id": 8,
+            "cat_parent": 2,
+            "cat_name": "Camera",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 8,
+            "cat_iframe": "PackageCat",
+            "child": []
+          },
+          {
+            "cat_id": 6,
+            "cat_parent": 2,
+            "cat_name": "Internet",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 6,
+            "cat_iframe": "PackageCat",
+            "child": [
+              {
+                "cat_id": 18,
+                "cat_parent": 6,
+                "cat_name": "Mesh Wifi",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": 18,
+                "cat_iframe": "PackageCat",
+                "child": []
+              },
+              {
+                "cat_id": 19,
+                "cat_parent": 6,
+                "cat_name": "Internet Tốc Độ Cao",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": 19,
+                "cat_iframe": "PackageCat",
+                "child": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cat_id": 10,
+        "cat_parent": 0,
+        "cat_name": "Gói Cước Mobile",
+        "cat_status": "true",
+        "cat_desc": null,
+        "cat_icon": "",
+        "cat_source": 10,
+        "cat_iframe": "PackageCat",
+        "child": [
+          {
+            "cat_id": 11,
+            "cat_parent": 10,
+            "cat_name": "Gói cước 4G/5G",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 11,
+            "cat_iframe": "PackageCat",
+            "child": [
+              {
+                "cat_id": 16,
+                "cat_parent": 11,
+                "cat_name": "Gói 30 ngày",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": 16,
+                "cat_iframe": "PackageCat",
+                "child": []
+              },
+              {
+                "cat_id": 17,
+                "cat_parent": 11,
+                "cat_name": "Gói dài ngày",
+                "cat_status": "true",
+                "cat_desc": null,
+                "cat_icon": "",
+                "cat_source": 17,
+                "cat_iframe": "PackageCat",
+                "child": []
+              }
+            ]
+          },
+          {
+            "cat_id": 12,
+            "cat_parent": 10,
+            "cat_name": "Gói cước 5G",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 12,
+            "cat_iframe": "PackageCat",
+            "child": []
+          },
+          {
+            "cat_id": 13,
+            "cat_parent": 10,
+            "cat_name": "Gói cước Hot",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 13,
+            "cat_iframe": "PackageCat",
+            "child": []
+          },
+          {
+            "cat_id": 15,
+            "cat_parent": 10,
+            "cat_name": "Gói Roaming",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 15,
+            "cat_iframe": "PackageCat",
+            "child": []
+          },
+          {
+            "cat_id": 14,
+            "cat_parent": 10,
+            "cat_name": "Gói cước Dcom",
+            "cat_status": "true",
+            "cat_desc": null,
+            "cat_icon": "",
+            "cat_source": 14,
+            "cat_iframe": "PackageCat",
+            "child": []
+          }
+        ]
+      }
+    ],
+    "allcatpackagemap": {
+      "1": {
+        "cat_id": 1,
+        "cat_name": "Gói cước di động (home)",
+        "cat_parent": 0,
+        "child": [
+          3,
+          4,
+          5
+        ]
+      },
+      "2": {
+        "cat_id": 2,
+        "cat_name": "Internet-Truyền hình-Camera (home)",
+        "cat_parent": 0,
+        "child": [
+          9,
+          7,
+          8,
+          6
+        ]
+      },
+      "3": {
+        "cat_id": 3,
+        "cat_name": "HOT",
+        "cat_parent": 1,
+        "child": []
+      },
+      "4": {
+        "cat_id": 4,
+        "cat_name": "GTGT",
+        "cat_parent": 1,
+        "child": []
+      },
+      "5": {
+        "cat_id": 5,
+        "cat_name": "Quốc Tế",
+        "cat_parent": 1,
+        "child": []
+      },
+      "6": {
+        "cat_id": 6,
+        "cat_name": "Internet",
+        "cat_parent": 2,
+        "child": [
+          18,
+          19
+        ]
+      },
+      "7": {
+        "cat_id": 7,
+        "cat_name": "Truyền hình",
+        "cat_parent": 2,
+        "child": []
+      },
+      "8": {
+        "cat_id": 8,
+        "cat_name": "Camera",
+        "cat_parent": 2,
+        "child": []
+      },
+      "9": {
+        "cat_id": 9,
+        "cat_name": "Combo Internet",
+        "cat_parent": 2,
+        "child": []
+      },
+      "10": {
+        "cat_id": 10,
+        "cat_name": "Gói Cước Mobile",
+        "cat_parent": 0,
+        "child": [
+          11,
+          12,
+          13,
+          15,
+          14
+        ]
+      },
+      "11": {
+        "cat_id": 11,
+        "cat_name": "Gói cước 4G/5G",
+        "cat_parent": 10,
+        "child": [
+          16,
+          17
+        ]
+      },
+      "12": {
+        "cat_id": 12,
+        "cat_name": "Gói cước 5G",
+        "cat_parent": 10,
+        "child": []
+      },
+      "13": {
+        "cat_id": 13,
+        "cat_name": "Gói cước Hot",
+        "cat_parent": 10,
+        "child": []
+      },
+      "14": {
+        "cat_id": 14,
+        "cat_name": "Gói cước Dcom",
+        "cat_parent": 10,
+        "child": []
+      },
+      "15": {
+        "cat_id": 15,
+        "cat_name": "Gói Roaming",
+        "cat_parent": 10,
+        "child": []
+      },
+      "16": {
+        "cat_id": 16,
+        "cat_name": "Gói 30 ngày",
+        "cat_parent": 11,
+        "child": []
+      },
+      "17": {
+        "cat_id": 17,
+        "cat_name": "Gói dài ngày",
+        "cat_parent": 11,
+        "child": []
+      },
+      "18": {
+        "cat_id": 18,
+        "cat_name": "Mesh Wifi",
+        "cat_parent": 6,
+        "child": []
+      },
+      "19": {
+        "cat_id": 19,
+        "cat_name": "Internet Tốc Độ Cao",
+        "cat_parent": 6,
+        "child": []
+      }
+    }
+  }
+}
